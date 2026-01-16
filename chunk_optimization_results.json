@@ -1,0 +1,242 @@
+[
+  {
+    "chunk_size": 400,
+    "overlap": 40,
+    "ratio": 0.1,
+    "score": 0.5349182492248454,
+    "metrics": {
+      "retrieval_accuracy": 0.3333333333333333,
+      "answer_relevance": 0.0,
+      "keyword_coverage": 1.0,
+      "avg_similarity": 0.33861638630504015
+    }
+  },
+  {
+    "chunk_size": 400,
+    "overlap": 60,
+    "ratio": 0.15,
+    "score": 0.5349182492248454,
+    "metrics": {
+      "retrieval_accuracy": 0.3333333333333333,
+      "answer_relevance": 0.0,
+      "keyword_coverage": 1.0,
+      "avg_similarity": 0.33861638630504015
+    }
+  },
+  {
+    "chunk_size": 400,
+    "overlap": 80,
+    "ratio": 0.2,
+    "score": 0.5349182492248454,
+    "metrics": {
+      "retrieval_accuracy": 0.3333333333333333,
+      "answer_relevance": 0.0,
+      "keyword_coverage": 1.0,
+      "avg_similarity": 0.33861638630504015
+    }
+  },
+  {
+    "chunk_size": 600,
+    "overlap": 30,
+    "ratio": 0.05,
+    "score": 0.5349182492248454,
+    "metrics": {
+      "retrieval_accuracy": 0.3333333333333333,
+      "answer_relevance": 0.0,
+      "keyword_coverage": 1.0,
+      "avg_similarity": 0.33861638630504015
+    }
+  },
+  {
+    "chunk_size": 600,
+    "overlap": 60,
+    "ratio": 0.1,
+    "score": 0.5349182492248454,
+    "metrics": {
+      "retrieval_accuracy": 0.3333333333333333,
+      "answer_relevance": 0.0,
+      "keyword_coverage": 1.0,
+      "avg_similarity": 0.33861638630504015
+    }
+  },
+  {
+    "chunk_size": 600,
+    "overlap": 90,
+    "ratio": 0.15,
+    "score": 0.5349182492248454,
+    "metrics": {
+      "retrieval_accuracy": 0.3333333333333333,
+      "answer_relevance": 0.0,
+      "keyword_coverage": 1.0,
+      "avg_similarity": 0.33861638630504015
+    }
+  },
+  {
+    "chunk_size": 600,
+    "overlap": 120,
+    "ratio": 0.2,
+    "score": 0.5349182492248454,
+    "metrics": {
+      "retrieval_accuracy": 0.3333333333333333,
+      "answer_relevance": 0.0,
+      "keyword_coverage": 1.0,
+      "avg_similarity": 0.33861638630504015
+    }
+  },
+  {
+    "chunk_size": 800,
+    "overlap": 40,
+    "ratio": 0.05,
+    "score": 0.5349182492248454,
+    "metrics": {
+      "retrieval_accuracy": 0.3333333333333333,
+      "answer_relevance": 0.0,
+      "keyword_coverage": 1.0,
+      "avg_similarity": 0.33861638630504015
+    }
+  },
+  {
+    "chunk_size": 800,
+    "overlap": 80,
+    "ratio": 0.1,
+    "score": 0.5349182492248454,
+    "metrics": {
+      "retrieval_accuracy": 0.3333333333333333,
+      "answer_relevance": 0.0,
+      "keyword_coverage": 1.0,
+      "avg_similarity": 0.33861638630504015
+    }
+  },
+  {
+    "chunk_size": 800,
+    "overlap": 160,
+    "ratio": 0.2,
+    "score": 0.5349182492248454,
+    "metrics": {
+      "retrieval_accuracy": 0.3333333333333333,
+      "answer_relevance": 0.0,
+      "keyword_coverage": 1.0,
+      "avg_similarity": 0.33861638630504015
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "overlap": 50,
+    "ratio": 0.05,
+    "score": 0.5349182492248454,
+    "metrics": {
+      "retrieval_accuracy": 0.3333333333333333,
+      "answer_relevance": 0.0,
+      "keyword_coverage": 1.0,
+      "avg_similarity": 0.33861638630504015
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "overlap": 100,
+    "ratio": 0.1,
+    "score": 0.5349182492248454,
+    "metrics": {
+      "retrieval_accuracy": 0.3333333333333333,
+      "answer_relevance": 0.0,
+      "keyword_coverage": 1.0,
+      "avg_similarity": 0.33861638630504015
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "overlap": 150,
+    "ratio": 0.15,
+    "score": 0.5349182492248454,
+    "metrics": {
+      "retrieval_accuracy": 0.3333333333333333,
+      "answer_relevance": 0.0,
+      "keyword_coverage": 1.0,
+      "avg_similarity": 0.33861638630504015
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "overlap": 200,
+    "ratio": 0.2,
+    "score": 0.5349182492248454,
+    "metrics": {
+      "retrieval_accuracy": 0.3333333333333333,
+      "answer_relevance": 0.0,
+      "keyword_coverage": 1.0,
+      "avg_similarity": 0.33861638630504015
+    }
+  },
+  {
+    "chunk_size": 1200,
+    "overlap": 60,
+    "ratio": 0.05,
+    "score": 0.5349182492248454,
+    "metrics": {
+      "retrieval_accuracy": 0.3333333333333333,
+      "answer_relevance": 0.0,
+      "keyword_coverage": 1.0,
+      "avg_similarity": 0.33861638630504015
+    }
+  },
+  {
+    "chunk_size": 1200,
+    "overlap": 180,
+    "ratio": 0.15,
+    "score": 0.5349182492248454,
+    "metrics": {
+      "retrieval_accuracy": 0.3333333333333333,
+      "answer_relevance": 0.0,
+      "keyword_coverage": 1.0,
+      "avg_similarity": 0.33861638630504015
+    }
+  },
+  {
+    "chunk_size": 400,
+    "overlap": 20,
+    "ratio": 0.05,
+    "score": 0.5099182492248454,
+    "metrics": {
+      "retrieval_accuracy": 0.3333333333333333,
+      "answer_relevance": 0.0,
+      "keyword_coverage": 0.9166666666666666,
+      "avg_similarity": 0.33861638630504015
+    }
+  },
+  {
+    "chunk_size": 800,
+    "overlap": 120,
+    "ratio": 0.15,
+    "score": 0.5099182492248454,
+    "metrics": {
+      "retrieval_accuracy": 0.3333333333333333,
+      "answer_relevance": 0.0,
+      "keyword_coverage": 0.9166666666666666,
+      "avg_similarity": 0.33861638630504015
+    }
+  },
+  {
+    "chunk_size": 1200,
+    "overlap": 120,
+    "ratio": 0.1,
+    "score": 0.5099182492248454,
+    "metrics": {
+      "retrieval_accuracy": 0.3333333333333333,
+      "answer_relevance": 0.0,
+      "keyword_coverage": 0.9166666666666666,
+      "avg_similarity": 0.33861638630504015
+    }
+  },
+  {
+    "chunk_size": 1200,
+    "overlap": 240,
+    "ratio": 0.2,
+    "score": 0.4682515825581786,
+    "metrics": {
+      "retrieval_accuracy": 0.3333333333333333,
+      "answer_relevance": 0.0,
+      "keyword_coverage": 0.7777777777777777,
+      "avg_similarity": 0.33861638630504015
+    }
+  }
+]
